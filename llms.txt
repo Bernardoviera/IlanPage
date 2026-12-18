@@ -14,6 +14,7 @@ Quinze anos à frente da ICS Engenharia. Em 2025 assumiu a Farfalle, fabricante 
 - [Contato](https://www.ilanpacheco.com.br/contato.html): formulário para palestras, workshops e parcerias.
 
 ## Blog
+- [Padronização de processos: a exceção que vira regra desmonta o sistema](https://www.ilanpacheco.com.br/blog-padronizacao-de-processos-a-excecao-que-vira-regra-desmonta-o-sistema.html) (2026-12-18): Padronização de processos não falha no desenho, falha na exceção sem registro. Como tratar exceções com dono, registro e prazo sem engessar a empresa.
 - [Como aprender com os erros sem transformar o fracasso em troféu](https://www.ilanpacheco.com.br/blog-como-aprender-com-os-erros-sem-transformar-o-fracasso-em-trofeu.html) (2026-12-11): Como aprender com os erros sem romantizar o fracasso: separar fato de interpretação, julgar a decisão e não só o resultado, e mudar algo concreto.
 - [Reunião de gestão semanal: pauta fixa vale mais que reunião longa](https://www.ilanpacheco.com.br/blog-reuniao-de-gestao-semanal-pauta-fixa-vale-mais-que-reuniao-longa.html) (2026-12-04): Reunião de gestão semanal com pauta fixa, decisão registrada e cadência: como transformar o encontro da equipe em processo e tirar o dono do centro.
 - [Descanso e produtividade: por que recuperação é insumo, não prêmio](https://www.ilanpacheco.com.br/blog-descanso-e-produtividade-por-que-recuperacao-e-insumo-nao-premio.html) (2026-11-27): Descanso e produtividade não são opostos. O que o treino para prova longa e a segurança do trabalho ensinam sobre tratar recuperação como insumo na empresa.
